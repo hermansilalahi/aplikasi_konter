@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "956040210990",
+    "project_id": "aplikasikonter-ddde7",
+    "storage_bucket": "aplikasikonter-ddde7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956040210990:android:b88c1da112b29961bd0dbf",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_konter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtekENS45UOYshizgyR251Q-QQ8OJR-bI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
